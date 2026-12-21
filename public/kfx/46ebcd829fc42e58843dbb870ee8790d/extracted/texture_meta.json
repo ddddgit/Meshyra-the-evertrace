@@ -1,0 +1,114 @@
+{
+ "Bones_Base": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Bones_Normal": {
+  "filter": 1,
+  "mips": true,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Bones_Occlusion": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Default-Particle": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Fuzzball_Clamped": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Light": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Skull_Texture": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Lava_Wall_BaseColor": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_RockWall_Black_BaseColor": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "electricArcSmall": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 1,
+  "wrapV": 1
+ },
+ "explodeDecal": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "flarespark": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 1,
+  "wrapV": 1
+ },
+ "fullcircle": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "glowSparks": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 1,
+  "wrapV": 1
+ },
+ "muzzleFlare": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 1,
+  "wrapV": 1
+ },
+ "realisticSmoke": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ }
+}

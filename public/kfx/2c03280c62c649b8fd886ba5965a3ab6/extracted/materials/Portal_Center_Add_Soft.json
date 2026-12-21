@@ -1,0 +1,279 @@
+{
+  "name": "Portal_Center_Add_Soft",
+  "shader": "Piloto Studio/UberFXSG",
+  "keywords": [
+    "_BUILTIN_SURFACE_TYPE_TRANSPARENT",
+    "_USEALPHAOVERRIDE",
+    "_USESOFTALPHA"
+  ],
+  "renderQueue": 3000,
+  "textures": {
+    "_AlphaOverride": {
+      "texture": "textures/gradient_001 - Copy.png",
+      "scale": {
+        "x": 1.0,
+        "y": 1.0
+      },
+      "offset": {
+        "x": 0.0,
+        "y": 0.41999998688697815
+      }
+    },
+    "_DetailNoise": {
+      "texture": "textures/TX_Noise_02.png",
+      "scale": {
+        "x": 1.0,
+        "y": 0.800000011920929
+      },
+      "offset": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    },
+    "_MainTex": {
+      "texture": "textures/Tx_Noise_29.png",
+      "scale": {
+        "x": 2.0,
+        "y": 1.0
+      },
+      "offset": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  "floats": {
+    "_AddPrecomputedVelocity": 0.0,
+    "_AlphaClip": 0.0,
+    "_AlphaCutoff": 0.9210000038146973,
+    "_AlphaCutoffEnable": 0.0,
+    "_AlphaDstBlend": 1.0,
+    "_AlphaSrcBlend": 1.0,
+    "_AlphaToMask": 0.0,
+    "_AlphaToMaskInspectorValue": 0.0,
+    "_Alpha_Clip_Threshold": 0.5,
+    "_BUILTIN_AlphaClip": 0.0,
+    "_BUILTIN_Blend": 2.0,
+    "_BUILTIN_CullMode": 0.0,
+    "_BUILTIN_DstBlend": 1.0,
+    "_BUILTIN_QueueControl": 1.0,
+    "_BUILTIN_QueueOffset": 0.0,
+    "_BUILTIN_SrcBlend": 5.0,
+    "_BUILTIN_Surface": 1.0,
+    "_BUILTIN_ZTest": 4.0,
+    "_BUILTIN_ZWrite": 0.0,
+    "_BUILTIN_ZWriteControl": 0.0,
+    "_Blend": 2.0,
+    "_BlendMode": 1.0,
+    "_CastShadows": 0.0,
+    "_ConservativeDepthOffsetEnable": 0.0,
+    "_Cull": 0.0,
+    "_CullMode": 0.0,
+    "_CullModeForward": 0.0,
+    "_Culling": 0.0,
+    "_DISABLEEROSION": 0.0,
+    "_DepthOffsetEnable": 0.0,
+    "_Desaturate": 0.0,
+    "_DisableErosion": 0.0,
+    "_DistortionEnable": 0.0,
+    "_DistortionIntensity": 0.8999999761581421,
+    "_DistortionOnly": 0.0,
+    "_DoubleSidedEnable": 1.0,
+    "_DoubleSidedGIMode": 0.0,
+    "_DoubleSidedNormalMode": 2.0,
+    "_DstBlend": 1.0,
+    "_EnableBlendModePreserveSpecularLighting": 0.0,
+    "_EnableFogOnTransparent": 0.0,
+    "_ExcludeFromTUAndAA": 0.0,
+    "_FRESNEL": 0.0,
+    "_Fresnel": 0.0,
+    "_FresnelPower": 1.0,
+    "_FresnelScale": 1.0,
+    "_Invert_Fresnel": 0.0,
+    "_MiddlePointPos": -0.2919999957084656,
+    "_MiddlePointPos1": 0.05000000074505806,
+    "_MultiplyNoiseDesaturation": 1.0,
+    "_OpaqueCullMode": 2.0,
+    "_QueueControl": -1.0,
+    "_QueueOffset": 0.0,
+    "_ReceivesSSR": 0.0,
+    "_ReceivesSSRTransparent": 0.0,
+    "_RenderQueueType": 4.0,
+    "_RequireSplitLighting": 0.0,
+    "_SoftFadeFactor": 1.0,
+    "_SourceBlendRGB": 1.0,
+    "_SrcBlend": 1.0,
+    "_StencilRef": 0.0,
+    "_StencilRefDepth": 1.0,
+    "_StencilRefDistortionVec": 4.0,
+    "_StencilRefGBuffer": 2.0,
+    "_StencilRefMV": 33.0,
+    "_StencilWriteMask": 6.0,
+    "_StencilWriteMaskDepth": 9.0,
+    "_StencilWriteMaskDistortionVec": 4.0,
+    "_StencilWriteMaskGBuffer": 14.0,
+    "_StencilWriteMaskMV": 43.0,
+    "_Surface": 1.0,
+    "_SurfaceType": 1.0,
+    "_Tint_Fresnel": 0.0,
+    "_TransparentBackfaceEnable": 0.0,
+    "_TransparentCullMode": 2.0,
+    "_TransparentDepthPostpassEnable": 0.0,
+    "_TransparentDepthPrepassEnable": 0.0,
+    "_TransparentSortPriority": 0.0,
+    "_TransparentWritingMotionVec": 0.0,
+    "_TransparentZWrite": 0.0,
+    "_USEALPHAOVERRIDE": 1.0,
+    "_USEPIXELATION": 0.0,
+    "_USERAMP": 0.0,
+    "_USESOFTALPHA": 1.0,
+    "_USEUVOFFSET": 0.0,
+    "_UseAlphaDisolve": 0.0,
+    "_UseAlphaOverride": 1.0,
+    "_UsePixelation": 0.0,
+    "_UseRamp": 0.0,
+    "_UseShadowThreshold": 0.0,
+    "_UseSoftAlpha": 1.0,
+    "_UseUVOffset": 0.0,
+    "_ZTest": 4.0,
+    "_ZTestDepthEqualForOpaque": 4.0,
+    "_ZTestGBuffer": 4.0,
+    "_ZTestTransparent": 4.0,
+    "_ZWrite": 0.0,
+    "_ZWriteControl": 0.0
+  },
+  "colors": {
+    "_AlphaOverrideChannel": {
+      "r": 1.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+    },
+    "_AlphaOverridePanning": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+    },
+    "_DetailAdditiveChannel": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+    },
+    "_DetailDisolveChannel": {
+      "r": 1.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+    },
+    "_DetailDistortionChannel": {
+      "r": 1.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+    },
+    "_DetailMultiplyChannel": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+    },
+    "_DetailNoisePanning": {
+      "r": 0.10000000149011612,
+      "g": 0.25,
+      "b": 0.0,
+      "a": 0.0
+    },
+    "_DetailVertexOffsetChannel": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+    },
+    "_Disolve_Fade_Range": {
+      "r": -0.25,
+      "g": 1.0,
+      "b": 0.0,
+      "a": 0.0
+    },
+    "_DoubleSidedConstants": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0,
+      "a": 0.0
+    },
+    "_EmissionColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0,
+      "a": 1.0
+    },
+    "_FlipbooksColumsRows": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 0.0,
+      "a": 0.0
+    },
+    "_FresnelColor": {
+      "r": 0.6778649091720581,
+      "g": 0.1293635219335556,
+      "b": 1.0090354681015015,
+      "a": 1.0
+    },
+    "_LastColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+    },
+    "_MainAlphaChannel": {
+      "r": 1.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+    },
+    "_MainAlphaPanning": {
+      "r": 0.5,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+    },
+    "_MainTextureChannel": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0,
+      "a": 1.0
+    },
+    "_MainTexturePanning": {
+      "r": 0.0,
+      "g": 0.5,
+      "b": 0.0,
+      "a": 0.0
+    },
+    "_MidColor": {
+      "r": 11.846814155578613,
+      "g": 11.846814155578613,
+      "b": 11.846814155578613,
+      "a": 0.0
+    },
+    "_Resolution": {
+      "r": 64.0,
+      "g": 64.0,
+      "b": 0.0,
+      "a": 0.0
+    },
+    "_UnlitColorMap_MipInfo": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+    },
+    "_WhiteColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0,
+      "a": 0.0
+    }
+  }
+}

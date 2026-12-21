@@ -1,0 +1,793 @@
+{
+ "AlphaCircle": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 1,
+  "wrapV": 1
+ },
+ "ChargedCloud_8x8_Loop_1": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "ChargedCloud_8x8_Loop_3": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "ChargedSmoke_8x8_Swirl_1": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "ChargedSmoke_8x8_Swirl_2": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Default-Particle": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "ElectricNoises": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "FX_Noise_05_T": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "FireNoise": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "FireQuad_Stylized": {
+  "filter": 2,
+  "mips": false,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Fire_Nova_Fire_Flakes": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Flare_Cross": {
+  "filter": 1,
+  "mips": false,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Flare_FatDot": {
+  "filter": 1,
+  "mips": false,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Flare_Glowdot": {
+  "filter": 1,
+  "mips": false,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Fleks_AlphaClipped": {
+  "filter": 1,
+  "mips": false,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Fleks_Shiny": {
+  "filter": 1,
+  "mips": false,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Fuzzball_Clamped": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "GliterryNoise_Disco": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Glow 1": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 1,
+  "wrapV": 1
+ },
+ "Gradient12": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient8.1": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient_Quad02_nomipmap": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient_Quad03": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient_maker_Noise_X_Cut_Left": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient_maker_Noise_Y_Cut_Down_clamp_nomio": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 1,
+  "wrapV": 1
+ },
+ "Gradient_maker_Noise_Y_Cut_Top": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient_maker_Nova_fire_spiral": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient_maker_Y_Fade_tappered": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient_maker_simple_round_radial": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient_topsidecut_Line_tappered": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "GroovyNoise": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "GroundCrack_RadialPostExplody": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Halo_Faded": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "IceNoise": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "LightFlash": {
+  "filter": 1,
+  "mips": false,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Lightning_H_Nova_FB_1": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Lightning_H_Trails_FB_1": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Lightning_Test_FB_1": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Maggot_NormalMap_T": {
+  "filter": 1,
+  "mips": true,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Noise7": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Noise_SuperContrasted": {
+  "filter": 1,
+  "mips": false,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Noise_TilingSoftWebbing": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "PackedNoises_Generic": {
+  "filter": 1,
+  "mips": false,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "PearlyRainbowNoise": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "RainbowColors": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "RainbowMirrorNoise": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "RainbowMirrorNoise_HighRes": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "RainbowRound": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Ring_StrongOutline_GlowInner": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "ShockBlue_Zap_4x4": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "SilkyWebbedNoise": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Simple_Smoke_disipassion_Explotion_alpha2025-05-312": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Simple_Star_Dust_Mask": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "SmokeHarsh": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "SmokeHarsh_BlackSpots": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Smoke_loop_thingy_alpha2025-05-30": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Spark_1": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Spark_3": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 1,
+  "wrapV": 1
+ },
+ "Sparks_Atlas": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_RockWall_Black_BaseColor": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TX_Noise_01": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TX_Trail_01": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TX_Trail_01_PerAxis": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 1
+ },
+ "T_Noise18": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "T_VFX_spark_05_rotated": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tapered_HorizontalGrad": {
+  "filter": 1,
+  "mips": false,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Trail73": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Trail_MaskTapering": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 1,
+  "wrapV": 1
+ },
+ "Trail_RibbonLightWindy 1": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Trail_SmokyArcane": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Trail_TaperedSoft": {
+  "filter": 1,
+  "mips": false,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Trail_TaperedSoft_02": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Trail_WispyGeneric": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Triangle Decal": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Twirl_v2": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Caustics_01": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Line_02": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 1
+ },
+ "Tx_Line_02_down": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 1
+ },
+ "Tx_Mask_02": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 1
+ },
+ "Tx_Mask_Liquid": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 1
+ },
+ "Tx_Noise_03": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_05": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_07": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_08": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_10": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_12": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_13": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_14": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_17": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_18": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_19": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_20": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_24": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_25": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_29": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_30": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_31": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_33": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_35": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_SmokeTrail_03": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Smoke_03": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Smoke_05": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "VoidRibbon": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "VoidRift": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "White": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "flare1_flare2": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "flare2_Simple": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "gradient_001 - Copy": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 1,
+  "wrapV": 1
+ },
+ "gradient_002": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "gradient_004": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "gradient_horizontal_Clamped": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 1,
+  "wrapV": 1
+ },
+ "sd_noise_202": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "tex_Noise_Caustic_Normal": {
+  "filter": 1,
+  "mips": true,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ }
+}

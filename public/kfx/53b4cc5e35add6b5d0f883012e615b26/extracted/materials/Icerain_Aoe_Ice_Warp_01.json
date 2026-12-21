@@ -1,0 +1,132 @@
+{
+  "name": "Icerain_Aoe_Ice_Warp_01",
+  "shader": "Piloto Studio/Piloto Warp",
+  "keywords": [
+    "_USE_SOFT_ALPHA"
+  ],
+  "renderQueue": 3050,
+  "textures": {
+    "_Alpha_Texture": {
+      "texture": "textures/Gradient_maker_Noise_X_Cut_Right.png",
+      "scale": {
+        "x": 1.0,
+        "y": 5.0
+      },
+      "offset": {
+        "x": -0.9399999976158142,
+        "y": 0.0
+      }
+    },
+    "_Distortion_Texture": {
+      "texture": "textures/CrystalNoise.png",
+      "scale": {
+        "x": 0.10000000149011612,
+        "y": 7.0
+      },
+      "offset": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  "floats": {
+    "_AddPrecomputedVelocity": 0.0,
+    "_AlphaClip": 0.0,
+    "_AlphaCutoffEnable": 1.0,
+    "_AlphaDstBlend": 10.0,
+    "_AlphaSrcBlend": 1.0,
+    "_AlphaToMask": 0.0,
+    "_AlphaToMaskInspectorValue": 0.0,
+    "_BUILTIN_AlphaClip": 0.0,
+    "_BUILTIN_Blend": 0.0,
+    "_BUILTIN_CullMode": 2.0,
+    "_BUILTIN_DstBlend": 10.0,
+    "_BUILTIN_QueueControl": 1.0,
+    "_BUILTIN_QueueOffset": 0.0,
+    "_BUILTIN_SrcBlend": 5.0,
+    "_BUILTIN_Surface": 1.0,
+    "_BUILTIN_ZTest": 4.0,
+    "_BUILTIN_ZWrite": 0.0,
+    "_BUILTIN_ZWriteControl": 0.0,
+    "_Blend": 0.0,
+    "_BlendMode": 0.0,
+    "_CastShadows": 0.0,
+    "_ConservativeDepthOffsetEnable": 0.0,
+    "_Cull": 2.0,
+    "_CullMode": 2.0,
+    "_CullModeForward": 2.0,
+    "_DepthOffsetEnable": 0.0,
+    "_Distortion_Strength": 0.10000000149011612,
+    "_DoubleSidedEnable": 0.0,
+    "_DoubleSidedGIMode": 0.0,
+    "_DoubleSidedNormalMode": 2.0,
+    "_DstBlend": 10.0,
+    "_EnableBlendModePreserveSpecularLighting": 0.0,
+    "_EnableFogOnTransparent": 0.0,
+    "_ExcludeFromTUAndAA": 0.0,
+    "_OpaqueCullMode": 2.0,
+    "_Polar_Coordinates": 1.0,
+    "_QueueControl": 1.0,
+    "_QueueOffset": 0.0,
+    "_RenderQueueType": 4.0,
+    "_SoftFadeFactor": 9.999999747378752e-05,
+    "_SrcBlend": 1.0,
+    "_StencilRef": 0.0,
+    "_StencilRefDepth": 1.0,
+    "_StencilRefDistortionVec": 4.0,
+    "_StencilRefMV": 33.0,
+    "_StencilWriteMask": 6.0,
+    "_StencilWriteMaskDepth": 9.0,
+    "_StencilWriteMaskDistortionVec": 4.0,
+    "_StencilWriteMaskMV": 43.0,
+    "_Surface": 1.0,
+    "_SurfaceType": 1.0,
+    "_TransparentBackfaceEnable": 0.0,
+    "_TransparentCullMode": 2.0,
+    "_TransparentDepthPostpassEnable": 0.0,
+    "_TransparentDepthPrepassEnable": 0.0,
+    "_TransparentSortPriority": 50.0,
+    "_TransparentWritingMotionVec": 0.0,
+    "_TransparentZWrite": 0.0,
+    "_USE_SOFT_ALPHA": 1.0,
+    "_Unpack_Normals": 1.0,
+    "_UseShadowThreshold": 0.0,
+    "_ZTest": 4.0,
+    "_ZTestDepthEqualForOpaque": 4.0,
+    "_ZTestTransparent": 4.0,
+    "_ZWrite": 0.0,
+    "_ZWriteControl": 0.0
+  },
+  "colors": {
+    "_Alpha_Channel_Picker": {
+      "r": 0.20000000298023224,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+    },
+    "_Alpha_Panning": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+    },
+    "_Distortion_Panning": {
+      "r": -0.5,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+    },
+    "_DoubleSidedConstants": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": -1.0,
+      "a": 0.0
+    },
+    "_EmissionColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0,
+      "a": 1.0
+    }
+  }
+}

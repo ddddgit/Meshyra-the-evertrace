@@ -1,0 +1,1346 @@
+{
+ "AlphaCircle": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 1,
+  "wrapV": 1
+ },
+ "Bones_Base": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Bones_Normal": {
+  "filter": 1,
+  "mips": true,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Bones_Occlusion": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Default-Particle": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "FX_Horizontal_Gradient_Noise_Packed_T": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Fire_aura_cilinder_symbol": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Fire_bloodNova_GroundDonutin_Decal_Dark": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Flames_Maker_FlamesDis": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "FlarePacked_270": {
+  "filter": 1,
+  "mips": false,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Flare_AnamorphicWide": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Flare_Cross": {
+  "filter": 1,
+  "mips": false,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Flare_FatDot": {
+  "filter": 1,
+  "mips": false,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Flare_Glint": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Flare_Glowdot": {
+  "filter": 1,
+  "mips": false,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Flare_SmallSpiky": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Flare_SoftCross": {
+  "filter": 1,
+  "mips": false,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Flare_Ultrawide": {
+  "filter": 1,
+  "mips": false,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Flecks_Fluid": {
+  "filter": 1,
+  "mips": false,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Flecks_Goopy": {
+  "filter": 1,
+  "mips": true,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Fleks_AlphaClipped": {
+  "filter": 1,
+  "mips": false,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Fleks_Shiny": {
+  "filter": 1,
+  "mips": false,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "FuzzballNoDark": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Fuzzball_Clamped": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "GhostTrail": {
+  "filter": 1,
+  "mips": false,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "GhostTrail_Clamped2": {
+  "filter": 1,
+  "mips": false,
+  "srgb": false,
+  "wrapU": 1,
+  "wrapV": 0
+ },
+ "GlassShards_Pickbook": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "GliterryNoise_Disco": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "GlitterNoiseRandom": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "GlowImpactCracks": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Glowdots_Speckles": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Glowing_Soft_02": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 1,
+  "wrapV": 1
+ },
+ "GoopFlipAlbedo": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient-Clamped": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 1,
+  "wrapV": 1
+ },
+ "Gradient8.1": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient_003": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 1,
+  "wrapV": 1
+ },
+ "Gradient_003 - Copy": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 1,
+  "wrapV": 1
+ },
+ "Gradient_Quad": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient_Quad02": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient_Quad02_nomipmap": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient_Quad03": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient_Voronoir_Line": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient_maker_Double_gradient_inverted": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient_maker_Noise_X_Cut_Left": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient_maker_Noise_X_Cut_Left_clamp": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 1,
+  "wrapV": 1
+ },
+ "Gradient_maker_Noise_X_Cut_Right": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient_maker_Noise_Y_Cut_Down": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient_maker_Noise_Y_Cut_Top": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient_maker_Nova_fire": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient_maker_Nova_fire_small": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient_maker_Nova_fire_spiral": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient_maker_TopCut_Fire_Taper": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient_maker_TopCut_Fire_Taper_small": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient_maker_TopCut_Taper": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient_maker_Y_Fade_Clamped": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 1,
+  "wrapV": 1
+ },
+ "Gradient_maker_Y_Fade_tappered": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient_maker_Y_Noise": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient_maker_add_fire_spiral": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient_maker_simple_round_radial": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient_maker_tappered_Xr": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient_maker_tappered_Xr_nomipmap": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Gradient_top_side_bigger_Clamped": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 1,
+  "wrapV": 0
+ },
+ "Gradient_topsidecut_Line_tappered": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "GroundCrack_RadialPostExplody": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "GroundDecal1_diff": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "GroundDecal3_diff": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "GroundDecal3_dis": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "GroundDecal3_norm": {
+  "filter": 1,
+  "mips": true,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "IceNoise": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "IceShockwave_Spiky": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Ice_Rune_Fill_1": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Ice_nova_Decal": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "ImpactCracks_Base": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Light": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Poison_Slash": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "PsicodelicNoise": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "PsyOpsTrail": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Quick_small_Smoke": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "RainbowColors": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "RainbowFlare": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "RainbowFlarenomipmap": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "RainbowMirrorNoise": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "RainbowMirrorNoise_HighRes": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Skull_Texture": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "SuperSimpleHolyRune": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "SwordSlash_Anime_Square": {
+  "filter": 1,
+  "mips": false,
+  "srgb": false,
+  "wrapU": 1,
+  "wrapV": 0
+ },
+ "TEX_Lava_Wall_BaseColor": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Pots_A_Color_2_BaseColor": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Pots_A_Normal": {
+  "filter": 1,
+  "mips": true,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Pots_A_OcclusionRoughnessMetallic": {
+  "filter": 1,
+  "mips": true,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Pots_B_Color_2_BaseColor": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Pots_B_Normal": {
+  "filter": 1,
+  "mips": true,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Pots_B_OcclusionRoughnessMetallic": {
+  "filter": 1,
+  "mips": true,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_RockWall_Black_BaseColor": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_SacksBarrel_BaseColor": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_SacksBarrel_Normal": {
+  "filter": 1,
+  "mips": true,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_SacksBarrel_OcclusionRoughnessMetallic": {
+  "filter": 1,
+  "mips": true,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_TreasureGems_Normal": {
+  "filter": 1,
+  "mips": true,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_TreasureGems_OcclusionRoughnessMetallic": {
+  "filter": 1,
+  "mips": true,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Treasure_Chest_Special_BaseColor": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Treasure_Chest_Special_Normal": {
+  "filter": 1,
+  "mips": true,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Treasure_Chest_Special_OcclusionRoughnessMetallic": {
+  "filter": 1,
+  "mips": true,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Treasure_Chest_Wood_BaseColor": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Treasure_Chest_Wood_Normal": {
+  "filter": 1,
+  "mips": true,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Treasure_Chest_Wood_OcclusionRoughnessMetallic": {
+  "filter": 1,
+  "mips": true,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Treasure_CoinsPile_Gold_BaseColor": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Treasure_CoinsPile_Normal": {
+  "filter": 1,
+  "mips": true,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Treasure_CoinsPile_OcclusionRoughnessMetallic": {
+  "filter": 1,
+  "mips": true,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Treasure_Gems_Blue_BaseColor": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Treasure_Gems_Green_BaseColor": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Treasure_Gems_Pink_BaseColor": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Treasure_Gems_Purple_BaseColor": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Treasure_Gems_RandomColor_A_BaseColor": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Treasure_Gems_RandomColor_B_BaseColor": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Treasure_Gems_Red_BaseColor": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Treasure_Gems_White_BaseColor": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Treasure_Gems_Yellow_BaseColor": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Treasure_Treasures_Gold_BaseColor": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Treasure_Treasures_Normal": {
+  "filter": 1,
+  "mips": true,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Treasure_Treasures_OcclusionRoughnessMetallic": {
+  "filter": 1,
+  "mips": true,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Treasures_BooksAndPaper_BaseColor": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Treasures_BooksAndPaper_Normal": {
+  "filter": 1,
+  "mips": true,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Treasures_BooksAndPaper_OcclusionRoughnessMetallic": {
+  "filter": 1,
+  "mips": true,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Treasures_Swords_BaseColor": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Treasures_Swords_Normal": {
+  "filter": 1,
+  "mips": true,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TEX_Treasures_Swords_OcclusionRoughnessMetallic": {
+  "filter": 1,
+  "mips": true,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TX_Noise_01": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TX_Noise_02": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TX_Noise_21": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TX_Noise_22": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "TX_Noise_23": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "T_Gradient": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "T_Gradient_Line_V20": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "T_Gradient_Vertical": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "T_Splash": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "T_Trail_Fairy_H": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "T_VFX__Primitive_triangle": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "T_bell": {
+  "filter": 1,
+  "mips": true,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_04": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_05": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_06_N": {
+  "filter": 1,
+  "mips": true,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_07": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_08": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_09": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_10": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_12": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_13": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_14": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_15": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_17": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_17_N": {
+  "filter": 1,
+  "mips": true,
+  "srgb": false,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_18": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_19": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_20": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_24": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_25": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_26": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_27": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_29": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_30": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_31": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_32": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_33": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_34": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_35": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_36": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_37": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Noise_Fiery_Diagonal": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Slash_07": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Slash_dissolve_Clamped": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 1,
+  "wrapV": 1
+ },
+ "Tx_SmokeTrail_01": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_SmokeTrail_02": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_SmokeTrail_02_Clamped": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 1
+ },
+ "Tx_SmokeTrail_03": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_SmokeTrail_04": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_SmokeTrail_06": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_SmokeTrail_06_Clamped": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 1
+ },
+ "Tx_Trail_02": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Tx_Trail_04_Clamped": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 1
+ },
+ "Tx_flash_01": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "VoidRibbon": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Vomit_Mask": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "WaterEdges": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Water_Splash_2": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "Wind_Runes_RUNE_rune": {
+  "filter": 1,
+  "mips": false,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "flarespark": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 1,
+  "wrapV": 1
+ },
+ "fullcircle": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "glowSparks": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 1,
+  "wrapV": 1
+ },
+ "muzzleFlare": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 1,
+  "wrapV": 1
+ },
+ "realisticSmoke": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "tex_Gradient": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ },
+ "twirl_02": {
+  "filter": 1,
+  "mips": true,
+  "srgb": true,
+  "wrapU": 0,
+  "wrapV": 0
+ }
+}

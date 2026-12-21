@@ -1,0 +1,130 @@
+{
+  "scene": "Chapter 1 \u2014 Wildbond Forest",
+  "units": "1 unit = 1 metre. Game axes: X east, Y up, Z south (north is -Z). Blender (X, Y, Z) = game (X, -Z, Y).",
+  "files": {
+    "scene": "chapter1-scene.glb",
+    "colliders": "chapter1-colliders.glb",
+    "height_png": "chapter1-height.png",
+    "height_bin": "chapter1-height.bin"
+  },
+  "heightmap": {
+    "resolution": 1025,
+    "extent": {
+      "x_min": -155.36,
+      "x_max": 155.36,
+      "z_min": -155.36,
+      "z_max": 155.36
+    },
+    "layout": "row 0 is game Z = -155.36 (north), the last row Z = +155.36; column 0 is X = -155.36, the last column X = +155.36",
+    "encoding": "16-bit unsigned; height = min + value / 65535 * (max - min). The .bin is little-endian, row by row; the .png is the same data as 16-bit greyscale.",
+    "min_height": -1.3107,
+    "max_height": 3.3615,
+    "metres_per_sample": 0.3034
+  },
+  "map": {
+    "radius": 155.36,
+    "rune_circle": {
+      "x": 0.0,
+      "z": -0.0,
+      "radius": 4,
+      "clear_radius": 12
+    },
+    "boss_arena": {
+      "x": 0,
+      "z": -101.79,
+      "radius": 16
+    },
+    "water_level": -0.75
+  },
+  "markers": {
+    "MARK_spawn": {
+      "position": [
+        0.0,
+        0.0,
+        141.39
+      ],
+      "facing": "north"
+    },
+    "MARK_rune_center": {
+      "position": [
+        0.0,
+        -0.07,
+        -0.0
+      ],
+      "radius": 4
+    },
+    "MARK_boss_spawn": {
+      "position": [
+        0.0,
+        0.3,
+        -106.79
+      ],
+      "arena_radius": 16
+    },
+    "MARK_clue_fire": {
+      "position": [
+        -109.04,
+        -0.577,
+        14.54
+      ],
+      "radius": 3,
+      "element": "fire"
+    },
+    "MARK_clue_water": {
+      "position": [
+        96.91,
+        -1.0,
+        14.58
+      ],
+      "radius": 3,
+      "element": "water"
+    },
+    "MARK_clue_electric": {
+      "position": [
+        -77.78,
+        -0.116,
+        -77.78
+      ],
+      "radius": 3,
+      "element": "electric"
+    },
+    "MARK_chest": {
+      "position": [
+        74.72,
+        -0.0,
+        81.96
+      ]
+    },
+    "MARK_exit": {
+      "position": [
+        0.0,
+        0.86,
+        -120.09
+      ]
+    },
+    "MARK_lookout_top": {
+      "position": [
+        -91.07,
+        6.1,
+        69.64
+      ],
+      "looks_at": "MARK_rune_center"
+    }
+  },
+  "lighting": {
+    "sun_color": "#FFD9A0",
+    "sun_strength": 3.2,
+    "sun_elevation_deg": 17.5,
+    "sun_from_bearing_deg": 210.6,
+    "sun_from_game": [
+      -34.0,
+      21.0,
+      57.4
+    ],
+    "sky_top": "#C9A0C0",
+    "sky_horizon": "#F5C98A",
+    "fog_color": "#9BB474",
+    "fog_near": 26.0,
+    "fog_far": 74.0
+  }
+}

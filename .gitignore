@@ -11,3 +11,5 @@ docs/
 backups/
 # the old single-file build of the first prototype, "Creature Survivor — Wildbond Arena" (2026-11-18)
 creature-survivor-game.html
+# the development notes (the README before 2026-12-21): kept on this computer only
+DEV-NOTES.md

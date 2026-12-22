@@ -105,11 +105,11 @@ export async function loadScenery(): Promise<boolean> {
   try {
     const loader = new GLTFLoader();
     const [branch, leaves, frond, grass, ...gltfs] = await Promise.all([
-      loadTexture('/textures/pine_branch.png', false),
-      loadTexture('/textures/leaf_cluster.png', false),
-      loadTexture('/textures/fern_frond.png', false),
-      loadTexture('/textures/grass_tuft.png', true),
-      ...TREE_NAMES.map((n) => loader.loadAsync(`/scenery/${n}.glb`)),
+      loadTexture('./textures/pine_branch.png', false),
+      loadTexture('./textures/leaf_cluster.png', false),
+      loadTexture('./textures/fern_frond.png', false),
+      loadTexture('./textures/grass_tuft.png', true),
+      ...TREE_NAMES.map((n) => loader.loadAsync(`./scenery/${n}.glb`)),
     ]);
     cardTex.needles = branch;
     cardTex.leaves = leaves;

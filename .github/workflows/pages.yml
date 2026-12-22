@@ -1,0 +1,47 @@
+# Builds the game and publishes it on GitHub Pages, at https://ddddgit.github.io/Meshyra-the-evertrace/
+# Runs on every push to main, or by hand from the Actions tab ("Run workflow").
+# Needs, once: Settings → Pages → Build and deployment → Source: "GitHub Actions".
+name: Publish the game on GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One publish at a time; a newer push waits for the running one instead of cancelling it.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install packages
+        run: npm ci
+      - name: Build the game
+        run: npm run build
+      - name: Set up Pages
+        uses: actions/configure-pages@v5
+      - name: Upload the built game
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - name: Publish
+        id: deployment
+        uses: actions/deploy-pages@v5

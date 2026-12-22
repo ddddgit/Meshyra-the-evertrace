@@ -44,8 +44,8 @@ const TABS: { id: Tab; label: string }[] = [
 const PAGE = { w: 1920, h: 1080 };
 const VW = PAGE.w / 100;
 
-const TREE_VIDEO = '/assets/album/tree.mp4';
-const TREE_STILL = '/assets/album/tree-still.webp';
+const TREE_VIDEO = './assets/album/tree.mp4';
+const TREE_STILL = './assets/album/tree-still.webp';
 
 /** How long the note that a memory was found stays up, seconds. */
 const NOTE_SECONDS = 4;
@@ -151,8 +151,8 @@ const GLYPHS: Record<Exclude<MemoryGlyph, 'flame'>, string> = {
 /** A small medallion with its sign (the note; and a memory found without a picture, which none is now). */
 const medalHtml = (glyph: MemoryGlyph) =>
   glyph === 'flame'
-    ? '<img src="/assets/album/medal-ember.webp" alt="" draggable="false" />'
-    : `<img src="/assets/album/medal.webp" alt="" draggable="false" />${svg(GLYPHS[glyph])}`;
+    ? '<img src="./assets/album/medal-ember.webp" alt="" draggable="false" />'
+    : `<img src="./assets/album/medal.webp" alt="" draggable="false" />${svg(GLYPHS[glyph])}`;
 
 /** "37 / 100", or in minutes for time ("12 / 60 min"). */
 function progressText(m: MemoryDef): string {

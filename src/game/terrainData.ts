@@ -32,7 +32,7 @@ export function blenderScenery(): { scene: THREE.Object3D; trunks: { x: number; 
 }
 
 /** Fetch the exported height data. Resolves either way; on any failure the game keeps its built-in terrain. */
-export async function loadTerrainData(base = '/scene/'): Promise<boolean> {
+export async function loadTerrainData(base = './scene/'): Promise<boolean> {
   try {
     const res = await fetch(`${base}chapter1-scene-manifest.json`, { cache: 'no-cache' });
     if (!res.ok) throw new Error(`manifest ${res.status}`);
@@ -85,7 +85,7 @@ export function terrainFromExport(): boolean {
  * The scenery and the tree trunks from the Blender export. Null when there is no export or a file fails to
  * load — the game then keeps drawing its own scenery.
  */
-export async function loadBlenderScenery(base = '/scene/'): Promise<{ scene: THREE.Object3D; trunks: { x: number; z: number; r: number }[] } | null> {
+export async function loadBlenderScenery(base = './scene/'): Promise<{ scene: THREE.Object3D; trunks: { x: number; z: number; r: number }[] } | null> {
   const m = manifest;
   if (!m) return null;
   try {

@@ -1759,7 +1759,7 @@ export class HerbGarden {
   async load(): Promise<void> {
     const G = HERB_GARDEN;
     const beds = gardenLayout().beds;
-    const draco = new DRACOLoader().setDecoderPath('/draco/');
+    const draco = new DRACOLoader().setDecoderPath('./draco/');
     const loader = new GLTFLoader().setDRACOLoader(draco);
     try {
       const kinds: BoxKind[] = ['square', 'long'];

@@ -93,7 +93,7 @@ const LOADING = { finish: 0.6 };
  * camera still, the clouds and her robe moving; 10 s, 1280 × 720, played muted and over and over. Its last frame is not its first, so each pass dissolves into the next over `fade` seconds (the CSS
  * transition on `.tv` is the same length). `poster` is its first frame, shown until it plays and under Reduce motion.
  */
-const TITLE_VIDEO = { src: '/video/title.mp4', poster: '/video/title-poster.jpg', fade: 1.2 };
+const TITLE_VIDEO = { src: './video/title.mp4', poster: './video/title-poster.jpg', fade: 1.2 };
 
 export class Intro {
   readonly el: HTMLElement;
@@ -143,7 +143,7 @@ export class Intro {
     // opens. (It used to be asked for only as the page opened, two frames before the forest's build held the page
     // for seconds: it could not be drawn until the build was over, and she appeared only as loading finished.)
     const strip = this.q<HTMLImageElement>('#ccRunStrip');
-    strip.src = '/assets/ui/meshy-run.webp';
+    strip.src = './assets/ui/meshy-run.webp';
     this.runReady = strip.decode().catch(() => undefined);
     this.motion = new SceneMotion(this.el);
 
@@ -494,7 +494,7 @@ export class Intro {
       ctx.drawImage(img, 0, 0);
       this.mapRegions = { w: cv.width, h: cv.height, px: ctx.getImageData(0, 0, cv.width, cv.height).data };
     };
-    img.src = '/assets/ui/regions.png';
+    img.src = './assets/ui/regions.png';
     const at = (e: MouseEvent): number => {
       const hit = (e.target as HTMLElement).closest<HTMLElement>('.wm-hit');
       if (hit) return Number(hit.dataset.ch);
@@ -774,7 +774,7 @@ function ui(): string {
       <!-- (the logo since 2026-12-19: silver MESHYRA under a silver tree, THE EVERTRACE in #a83c0e, cut out of its
            dark backdrop by tools/ui/title_logo.py; the logos before it that day, the rune mark, the lettered MAGIC
            MESHY and the "Chapter One · The Rune Valley" line are in backups/title-2026-12-19/) -->
-      <h1 class="game-title"><img class="title-logo" src="/assets/ui/title-meshyra.webp" alt="Meshyra: The Evertrace" width="2036" height="957" draggable="false"></h1>
+      <h1 class="game-title"><img class="title-logo" src="./assets/ui/title-meshyra.webp" alt="Meshyra: The Evertrace" width="2036" height="957" draggable="false"></h1>
     </div>
     <div class="spacer"></div>
     <nav class="menu" aria-label="Main menu">
@@ -882,7 +882,7 @@ function panels(): string {
       `<p class="ip-sub">Pick up where the valley left you. Choose a chapter on the map.</p>
       <div class="wm">
         <div class="wm-map" id="wmMap">
-          <img class="wm-base" src="/assets/ui/world-map.webp" alt="A painted map, west to east: a green valley with a lake and a village, lava wastes with a dark fortress and a burning bridge, and a crown of ice spires, each with its chapter mark." draggable="false">
+          <img class="wm-base" src="./assets/ui/world-map.webp" alt="A painted map, west to east: a green valley with a lake and a village, lava wastes with a dark fortress and a burning bridge, and a crown of ice spires, each with its chapter mark." draggable="false">
           ${WORLD_MAP.map((c) => `<div class="wm-lit" data-ch="${c.n}"><div></div></div><div class="wm-name" data-ch="${c.n}"></div><div class="wm-node" data-ch="${c.n}"></div>`).join('')}
           ${WORLD_MAP.map((c) => `<button class="wm-hit" data-ch="${c.n}" aria-label="Chapter ${c.n}: ${c.name}. ${c.state}."></button>`).join('')}
           <button class="wm-go" id="wmContinue" style="left:${(WORLD_MAP_GO[0] - WORLD_MAP_GO[2] / 2) * 100}%;top:${(WORLD_MAP_GO[1] - WORLD_MAP_GO[3] / 2) * 100}%;width:${WORLD_MAP_GO[2] * 100}%;height:${WORLD_MAP_GO[3] * 100}%">Continue</button>

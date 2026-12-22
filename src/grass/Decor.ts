@@ -55,8 +55,8 @@ export class Decor {
     const def = DECOR[this.kind];
     if (available && !available.has(def.file)) return false;
     try {
-      const loader = new GLTFLoader().setDRACOLoader(new DRACOLoader().setDecoderPath('/draco/'));
-      const gltf = await loader.loadAsync(`/assets/${def.file}`);
+      const loader = new GLTFLoader().setDRACOLoader(new DRACOLoader().setDecoderPath('./draco/'));
+      const gltf = await loader.loadAsync(`./assets/${def.file}`);
       gltf.scene.updateMatrixWorld(true);
       const box = new THREE.Box3().setFromObject(gltf.scene);
       const size = box.getSize(new THREE.Vector3());

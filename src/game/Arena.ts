@@ -255,7 +255,7 @@ export class Arena {
     this.scene.add(this.forest.group);
     // Meshy-made flowers or mushrooms in public/assets/ replace the placeholders; nothing waits for them.
     const forest = this.forest;
-    void fetch('/asset-list.json', { cache: 'no-store' })
+    void fetch('./asset-list.json', { cache: 'no-store' })
       .then((r) => (r.ok ? (r.json() as Promise<string[]>) : null))
       .catch(() => null)
       .then((list) => forest.decor.forEach((d) => void d.useGlbIfPresent(Array.isArray(list) ? new Set(list) : null)));

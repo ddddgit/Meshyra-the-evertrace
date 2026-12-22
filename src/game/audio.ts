@@ -532,7 +532,7 @@ function startMapMusic(): void {
   if (mapTrack === null) {
     mapTrack = 'looking';
     const audio = ctx;
-    void fetch('/audio/map/music.mp3')
+    void fetch('./audio/map/music.mp3')
       .then((r) => (r.ok && (r.headers.get('content-type') ?? '').startsWith('audio') ? r.arrayBuffer() : Promise.reject(new Error('none'))))
       .then((data) => audio.decodeAudioData(data))
       .then((buffer) => (mapTrack = buffer))

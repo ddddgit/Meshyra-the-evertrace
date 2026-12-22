@@ -1167,6 +1167,9 @@ export class Game {
           this.hud.toast(this.strolling ? 'Strolling' : 'Walking');
         }
         else if (FOOTWORK.jump.keys.includes(code) && !this.hud.skillTestOpen) this.player?.tryJump();
+        // Everything below is a developer test tool (the T Y U I O H G lists, the number-row test casts, the ` readout):
+        // on the dev server only, never in the built game players get (2026-12-21, before it went on GitHub Pages).
+        else if (!import.meta.env.DEV) return;
         else if (code === 'Backquote') this.hud.toggleDebug();
         else if (code === DUMPLING.list.toggleKey) this.hud.toggleDumplingTest();
         else if (this.hud.dumplingTestOpen && this.dumplingTestKey(code)) return;

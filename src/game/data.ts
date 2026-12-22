@@ -283,9 +283,9 @@ export const HEROINE = {
    * those in `choices` are played (models.ts), so they are not looked for.
    */
   files: {
-    meshyra: '/assets/meshyra.glb',
-    maiden: '/assets/maiden.glb',
-    meshy: '/assets/meshy.glb',
+    meshyra: './assets/meshyra.glb',
+    maiden: './assets/maiden.glb',
+    meshy: './assets/meshy.glb',
   },
   /** Old names still understood (an address's `?model=`, or a pick remembered in this browser): Inkwash is Meshyra now. */
   aliases: { inkwash: 'meshyra' } as Record<string, HeroineKey>,
@@ -1354,8 +1354,8 @@ export const DUMPLING = {
    * colour of the plain ball that stands in until the model is loaded. Chapter 1's spots take them in turn.
    */
   kinds: [
-    { name: 'Rainbow Dumpling', file: '/assets/dumpling.glb', glow: 0xffc8f0, standIn: 0xffe3f6 },
-    { name: 'Sea Sphere', file: '/assets/seasphere.glb', glow: 0x8fd8ff, standIn: 0x9fd8ff },
+    { name: 'Rainbow Dumpling', file: './assets/dumpling.glb', glow: 0xffc8f0, standIn: 0xffe3f6 },
+    { name: 'Sea Sphere', file: './assets/seasphere.glb', glow: 0x8fd8ff, standIn: 0x9fd8ff },
   ],
   // (0.8 until 2026-12-20, "make dumpling smaller")
   size: 0.5,
@@ -1511,7 +1511,7 @@ export const PATH_ORDER: PathId[] = ['thunder', 'water', 'poison', 'fire', 'fros
  * into the ground. Meshy bumps into its trunk (`trunk` m round) and the camera keeps out of the trunk up to
  * `trunkHeight`.
  */
-export const STAR_TREE = { file: '/assets/star-tree.glb', height: 13, turn: 0, sink: 0.1, trunk: 1.1, trunkHeight: 7 };
+export const STAR_TREE = { file: './assets/star-tree.glb', height: 13, turn: 0, sink: 0.1, trunk: 1.1, trunkHeight: 7 };
 
 export const LIGHTNING_LEAF = {
   // (the tip of the tree's lowest limb, 3.5 m up: since 2026-12-16; it hung from the limb above, at [3.04, 5.6, -3.5], out 2.5)
@@ -1597,7 +1597,7 @@ export const PICKUP = {
  * picks them up there (PICKUP.items.stone) and sets them on the fire altar (ALTARS.fire), which wakes.
  */
 export const MOLTEN = {
-  file: '/assets/molten-stones.glb',
+  file: './assets/molten-stones.glb',
   width: 0.94,
   height: 0.83,
   atRing: 1.5,
@@ -1694,9 +1694,9 @@ export const ALTARS = {
   },
   list: [
     // (fire stood north, water south-east and flower west-south-west at first; swapped round on 2026-12-16)
-    { id: 'water', file: '/assets/altars/water.glb', deg: 8, out: 10.5 },
-    { id: 'flower', file: '/assets/altars/flower.glb', deg: 140, out: 11 },
-    { id: 'fire', file: '/assets/altars/fire.glb', deg: 250, out: 11 },
+    { id: 'water', file: './assets/altars/water.glb', deg: 8, out: 10.5 },
+    { id: 'flower', file: './assets/altars/flower.glb', deg: 140, out: 11 },
+    { id: 'fire', file: './assets/altars/fire.glb', deg: 250, out: 11 },
   ],
 } as const;
 
@@ -1707,7 +1707,7 @@ export const ALTARS = {
  * has a `Chest_Open` clip (1.15 s).
  */
 export const CHEST = {
-  file: '/assets/chest.glb',
+  file: './assets/chest.glb',
   scale: 1.15,
   sink: 0.02,
   /**
@@ -2194,7 +2194,7 @@ export const FALLS = {
  *   the haze is near full: at half its ridges and gullies still show.
  */
 export const CANYON = {
-  file: '/assets/canyon.glb',
+  file: './assets/canyon.glb',
   scale: 160,
   mouth: { x: 0.12, z: 0.72 },
   at: { x: 170, z: 18.5 },
@@ -2326,7 +2326,7 @@ export const POND = {
    * model's pads stand a little above its foot) and rise and fall `bob` metres with the water.
    */
   lilies: {
-    file: '/assets/yard/lilies.glb',
+    file: './assets/yard/lilies.glb',
     rafts: [
       { east: -2.9, south: 1.1, turn: 0.4, size: 1 },
       { east: -1.0, south: 2.9, turn: 2.3, size: 0.8 },
@@ -2352,7 +2352,7 @@ export const POND = {
    * pitches `pitch` (radians) from side to side and end to end, and swings `swing` on its mooring; `slow` is how
    * fast all of that goes (1 = a roll every six seconds or so).
    */
-  boat: { file: '/assets/yard/boat.glb', beam: 2.12, off: 0.35, skew: 0.12, draught: 0.34, heave: 0.045, roll: 0.05, pitch: 0.018, swing: 0.03, slow: 1 },
+  boat: { file: './assets/yard/boat.glb', beam: 2.12, off: 0.35, skew: 0.12, draught: 0.34, heave: 0.045, roll: 0.05, pitch: 0.018, swing: 0.03, slow: 1 },
   /**
    * The Hanging Lotus (倒垂荷花, since 2026-12-13): one great lotus whose full pink bloom hangs head-down from a
    * curved stalk over its own pad, glowing warm gold from inside. public/assets/yard/hanging-lotus.glb, packed by
@@ -2368,7 +2368,7 @@ export const POND = {
    * the water under it at `waterOpacity`. All of it breathes slowly, once every `period` seconds, by `breathe`.
    */
   lotus: {
-    file: '/assets/yard/hanging-lotus.glb',
+    file: './assets/yard/hanging-lotus.glb',
     fromEnd: 3.4,
     side: 1,
     gap: 0.12,
@@ -2480,7 +2480,7 @@ export const RING_LOOK = {
 };
 
 export const LAIR = {
-  file: '/assets/thorn-cave.glb',
+  file: './assets/thorn-cave.glb',
   back: 16.5,
   sink: 0.12,
   mound: { north: 5.5, radius: 14 },
@@ -2868,7 +2868,7 @@ export const ELEMENT_ALTAR = {
  *                 open map closes as she walks away
  */
 export const RUNE_MAP = {
-  image: '/assets/ui/rune-map.webp',
+  image: './assets/ui/rune-map.webp',
   /**
    * Its back (2026-12-19, "draw a mini map with three locations and middle altar on back of it"): the same sheet turned
    * over, the front's drawings showing faintly through, and a small map inked on it, north up, to scale: the rune
@@ -2879,7 +2879,7 @@ export const RUNE_MAP = {
    * tools/ui/rune_map_back.py; north-south drawn a little shorter than east-west, so the courtyard fits). Full
    * screen, E turns the sheet over and E again puts it down.
    */
-  back: '/assets/ui/rune-map-back.webp',
+  back: './assets/ui/rune-map-back.webp',
   width: 0.95,
   turn: 0.25,
   flash: { every: 2, rise: 0.08, fall: 0.55, rest: 0.08, peak: 2.0, halo: 1.55, untilRead: true },
@@ -2913,7 +2913,7 @@ export interface YardItem {
   walk?: boolean;
 }
 export const YARD = {
-  files: '/assets/yard/',
+  files: './assets/yard/',
   /** Sunk this far unless the item says otherwise, so a base meets the ground. */
   sink: 0.06,
   /**
@@ -3214,7 +3214,7 @@ export const PRACTICE_TARGET = { at: { dx: 9.5, dz: 2.6 }, reach: 10, group: 'pr
  * `parts` and `door` are as exported and are multiplied by `scale` in the game, `at`, `table` and `light` are not.
  */
 export const COTTAGE = {
-  file: '/assets/estate.glb',
+  file: './assets/estate.glb',
   /** Where its origin stands from the fountain (east, south): its eaves a step inside the fence on both sides. */
   /**
    * Drawn this many times its exported size. At 1 the ordinary doors in the two ranges were only as tall as Meshy
@@ -3250,7 +3250,7 @@ export const COTTAGE = {
 export const HORIZON = {
   /** The camera sees to here: the far ground runs out to it and the picture hangs inside it. */
   cameraFar: 1300,
-  files: '/assets/sky/valley-dusk/',
+  files: './assets/sky/valley-dusk/',
   sun: [0.889, 0.0823, 0.4505] as [number, number, number],
   /** Half the side of the box the five pictures are hung on, centred on the camera. */
   distance: 600,
@@ -3521,7 +3521,7 @@ export const CHAPTER1 = {
    */
   stoneRing: {
     ...RING_AT,
-    file: '/assets/stone-ring.glb',
+    file: './assets/stone-ring.glb',
     scale: 4.2,
     spread: 3,
     glow: 0.4,
@@ -3539,7 +3539,7 @@ export const CHAPTER1 = {
    * deeper pink the file gives light passing through it, with a little glow of its own colour (`topGlow`). Meshy
    * bumps into it and the camera keeps out of it.
    */
-  unshadowStones: { file: '/assets/unshadow-stones.glb', scale: 2.1, sink: 0.1, topOpacity: 0.86, topGlow: 0.32 },
+  unshadowStones: { file: './assets/unshadow-stones.glb', scale: 2.1, sink: 0.1, topOpacity: 0.86, topGlow: 0.32 },
   /**
    * The Green-Robed Elder (绿袍长者), an NPC standing beside the Unshadow Stones in the middle of the stone ring: 2.4 m
    * from the cairn's middle, toward the side path coming in (it ends just past him). public/assets/elder.glb, packed
@@ -3564,7 +3564,7 @@ export const CHAPTER1 = {
    * `arrive.notes`. The map's music fades in over 3 s of itself.
    */
   openingVideo: {
-    file: '/video/opening.mp4',
+    file: './video/opening.mp4',
     skipAfter: 1,
     endFade: 1.0,
     skipFade: 0.5,
@@ -3592,7 +3592,7 @@ export const CHAPTER1 = {
    * again at 8 Mbps, 10 MB, was 19): once on a save, just before the first Thornmaw fight, whichever way it starts
    * (the story's, in the north ring, or one from the monsters list), and then Thornmaw comes (Story.beforeBoss).
    */
-  bossVideo: { file: '/video/thornmaw.mp4', skipAfter: 1, endFade: 1.0, skipFade: 0.5, lift: 1.6 },
+  bossVideo: { file: './video/thornmaw.mp4', skipAfter: 1, endFade: 1.0, skipFade: 0.5, lift: 1.6 },
   /**
    * The video as Thornmaw is beaten (2026-12-20, "here is video after kill": afterbosskill.mp4, 10 s, 1280 x 720, 24 fps,
    * with sound; her frost freezes the beast, it crashes down, she stands; its "AI" badge covered with the corner logo,
@@ -3600,12 +3600,12 @@ export const CHAPTER1 = {
    * fight came; it has shown the fall, so after it the beast is gone at once rather than sinking away
    * (Story.afterBossVideo, Boss.settleNow).
    */
-  bossDownVideo: { file: '/video/thornmaw-down.mp4', skipAfter: 1, endFade: 1.0, skipFade: 0.5, lift: 1.6 },
+  bossDownVideo: { file: './video/thornmaw-down.mp4', skipAfter: 1, endFade: 1.0, skipFade: 0.5, lift: 1.6 },
   pickupVideos: {
     calm: { range: 25, after: 2 },
-    stone: { file: '/video/first-ember.mp4', skipAfter: 1, endFade: 1.0, skipFade: 0.5, lift: 1.6 },
-    lotus: { file: '/video/hanging-lotus.mp4', skipAfter: 1, endFade: 1.0, skipFade: 0.5, lift: 1.6 },
-    leaf: { file: '/video/green-leaf.mp4', skipAfter: 1, endFade: 1.0, skipFade: 0.5, lift: 1.6 },
+    stone: { file: './video/first-ember.mp4', skipAfter: 1, endFade: 1.0, skipFade: 0.5, lift: 1.6 },
+    lotus: { file: './video/hanging-lotus.mp4', skipAfter: 1, endFade: 1.0, skipFade: 0.5, lift: 1.6 },
+    leaf: { file: './video/green-leaf.mp4', skipAfter: 1, endFade: 1.0, skipFade: 0.5, lift: 1.6 },
   },
   /**
    * The Star Tree's chest (2026-12-20, "after kill lizard, drop a chest near star tree, its a secert letter after
@@ -3617,7 +3617,7 @@ export const CHAPTER1 = {
   starChest: { guard: 'starGuard', at: { x: -105.56, z: 12.1 }, yaw: 2.182, rise: 0.8, letterAfter: 1.0 },
   /** Seconds after the map is put down (E) before her words about it (Story.afterMap). */
   mapLineDelay: 0.5,
-  elder: { x: r2(CHAPTER1_ELDER.beside), z: r2(CABIN_Z - YARD.court.north - YARD.court.halfZ - CHAPTER1_ELDER.outside), faces: { x: 0, z: r2(CABIN_Z - YARD.court.north - YARD.court.halfZ) }, file: '/assets/elder.glb', height: 1.9, radius: 0.45, talk: { reach: 3.5, face: 6, headMax: 55, turn: 1.4 } },
+  elder: { x: r2(CHAPTER1_ELDER.beside), z: r2(CABIN_Z - YARD.court.north - YARD.court.halfZ - CHAPTER1_ELDER.outside), faces: { x: 0, z: r2(CABIN_Z - YARD.court.north - YARD.court.halfZ) }, file: './assets/elder.glb', height: 1.9, radius: 0.45, talk: { reach: 3.5, face: 6, headMax: 55, turn: 1.4 } },
   crackedWall: { hits: 3 },
   /** The only water on the map: a cliff with a fall in the east, the pool under it, and a short stream toward the centre. */
   water: {
@@ -3814,24 +3814,24 @@ export const CHAPTER1 = {
  */
 export const GATHER = {
   models: {
-    bones: { file: '/assets/gather/bones.glb', width: 2.5, sink: 0.1, solid: 0.6, glow: 0 },
-    bonesSkullStack: { file: '/assets/gather/bones-skull-stack.glb', width: 1.4, sink: 0.04, solid: 0.6, glow: 0 },
+    bones: { file: './assets/gather/bones.glb', width: 2.5, sink: 0.1, solid: 0.6, glow: 0 },
+    bonesSkullStack: { file: './assets/gather/bones-skull-stack.glb', width: 1.4, sink: 0.04, solid: 0.6, glow: 0 },
     // (scattered on the ground and low: she walks over them)
-    bonesScattered: { file: '/assets/gather/bones-scattered.glb', width: 1.9, sink: 0.03, solid: 0, glow: 0 },
-    flower: { file: '/assets/gather/poison-flower.glb', width: 1.4, sink: 0.06, solid: 0.45, glow: 0.22 },
-    flowerPurpleGiant: { file: '/assets/gather/flower-purple-giant.glb', width: 0.95, sink: 0.08, solid: 0.45, glow: 0.22 },
-    flowerGreenMaw: { file: '/assets/gather/flower-green-maw.glb', width: 1.6, sink: 0.08, solid: 0.5, glow: 0.15 },
-    flowerCrimsonCluster: { file: '/assets/gather/flower-crimson-cluster.glb', width: 1.0, sink: 0.08, solid: 0.45, glow: 0.22 },
-    flowerBlueBell: { file: '/assets/gather/flower-blue-bell.glb', width: 0.8, sink: 0.08, solid: 0.45, glow: 0.3 },
-    flowerBlackThorn: { file: '/assets/gather/flower-black-thorn.glb', width: 1.0, sink: 0.08, solid: 0.45, glow: 0.1 },
-    pillar: { file: '/assets/gather/pillar.glb', width: 2.0, sink: 0.12, solid: 0.6, glow: 0 },
-    crystalPit: { file: '/assets/gather/crystal-pit.glb', width: 3.0, sink: 0.14, solid: 0.5, glow: 0.4 },
-    mushroomOrange: { file: '/assets/gather/mushrooms.glb', width: 1.5, sink: 0.06, solid: 0.55, glow: 0.3 },
-    mushroomGoldTall: { file: '/assets/gather/mushroom-gold-tall.glb', width: 1.0, sink: 0.16, solid: 0.55, glow: 0.25 },
-    mushroomRedLow: { file: '/assets/gather/mushroom-red-low.glb', width: 1.7, sink: 0.16, solid: 0.55, glow: 0.25 },
-    mushroomBlueCrystal: { file: '/assets/gather/mushroom-blue-crystal.glb', width: 1.2, sink: 0.16, solid: 0.5, glow: 0.4 },
-    mushroomPurpleGiant: { file: '/assets/gather/mushroom-purple-giant.glb', width: 1.0, sink: 0.16, solid: 0.5, glow: 0.3 },
-    mushroomBrownDense: { file: '/assets/gather/mushroom-brown-dense.glb', width: 1.6, sink: 0.16, solid: 0.55, glow: 0.12 },
+    bonesScattered: { file: './assets/gather/bones-scattered.glb', width: 1.9, sink: 0.03, solid: 0, glow: 0 },
+    flower: { file: './assets/gather/poison-flower.glb', width: 1.4, sink: 0.06, solid: 0.45, glow: 0.22 },
+    flowerPurpleGiant: { file: './assets/gather/flower-purple-giant.glb', width: 0.95, sink: 0.08, solid: 0.45, glow: 0.22 },
+    flowerGreenMaw: { file: './assets/gather/flower-green-maw.glb', width: 1.6, sink: 0.08, solid: 0.5, glow: 0.15 },
+    flowerCrimsonCluster: { file: './assets/gather/flower-crimson-cluster.glb', width: 1.0, sink: 0.08, solid: 0.45, glow: 0.22 },
+    flowerBlueBell: { file: './assets/gather/flower-blue-bell.glb', width: 0.8, sink: 0.08, solid: 0.45, glow: 0.3 },
+    flowerBlackThorn: { file: './assets/gather/flower-black-thorn.glb', width: 1.0, sink: 0.08, solid: 0.45, glow: 0.1 },
+    pillar: { file: './assets/gather/pillar.glb', width: 2.0, sink: 0.12, solid: 0.6, glow: 0 },
+    crystalPit: { file: './assets/gather/crystal-pit.glb', width: 3.0, sink: 0.14, solid: 0.5, glow: 0.4 },
+    mushroomOrange: { file: './assets/gather/mushrooms.glb', width: 1.5, sink: 0.06, solid: 0.55, glow: 0.3 },
+    mushroomGoldTall: { file: './assets/gather/mushroom-gold-tall.glb', width: 1.0, sink: 0.16, solid: 0.55, glow: 0.25 },
+    mushroomRedLow: { file: './assets/gather/mushroom-red-low.glb', width: 1.7, sink: 0.16, solid: 0.55, glow: 0.25 },
+    mushroomBlueCrystal: { file: './assets/gather/mushroom-blue-crystal.glb', width: 1.2, sink: 0.16, solid: 0.5, glow: 0.4 },
+    mushroomPurpleGiant: { file: './assets/gather/mushroom-purple-giant.glb', width: 1.0, sink: 0.16, solid: 0.5, glow: 0.3 },
+    mushroomBrownDense: { file: './assets/gather/mushroom-brown-dense.glb', width: 1.6, sink: 0.16, solid: 0.55, glow: 0.12 },
   },
   groups: {
     bones: ['bones', 'bonesSkullStack', 'bonesScattered'],
@@ -3921,7 +3921,7 @@ export const STEP_SOUND = {
  *   crystals at every lightning-crystal pit of the gathering places
  */
 export const MAP_SOUND = {
-  dir: '/audio/map/',
+  dir: './audio/map/',
   // (the quietest of them all, asked 2026-12-17: it was 0.5; the next quietest is 0.45)
   forest: { file: 'forest.mp3', loud: 0.2, boost: 2.5 },
   wind: { file: 'wind.mp3', loud: 0.45, boost: 0.85, within: 85, base: 0.13 },

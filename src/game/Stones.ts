@@ -11,7 +11,7 @@ import { seeThrough } from './sceneUtil';
  * little under a third of the way up from its underside, so that much of it is in the ground where it is set down
  * at the ground's height.
  */
-export const STONES_FILE = '/assets/stones.glb';
+export const STONES_FILE = './assets/stones.glb';
 
 export interface StoneSet {
   shapes: THREE.BufferGeometry[];
@@ -23,7 +23,7 @@ let loading: Promise<StoneSet> | null = null;
 /** The stones, loaded once and shared. Rejects if the file cannot be read (the caller keeps its old stones). */
 export function loadStones(): Promise<StoneSet> {
   if (loading) return loading;
-  const draco = new DRACOLoader().setDecoderPath('/draco/');
+  const draco = new DRACOLoader().setDecoderPath('./draco/');
   loading = new GLTFLoader()
     .setDRACOLoader(draco)
     .loadAsync(STONES_FILE)

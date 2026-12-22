@@ -82,7 +82,7 @@ export class Ground {
       u[`uTint${K}`] = { value: new THREE.Color(GROUND.tint[name]) };
       const load = (file: string, key: string, srgb: boolean) =>
         loader.load(
-          `/assets/textures/ground/${name}/${name}_${file}.jpg`,
+          `./assets/textures/ground/${name}/${name}_${file}.jpg`,
           (t) => {
             t.wrapS = t.wrapT = THREE.RepeatWrapping;
             t.anisotropy = 8;

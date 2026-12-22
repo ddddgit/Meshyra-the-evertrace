@@ -1817,7 +1817,7 @@ export class Forest implements World {
     const cabinWall = this.capsule(x - 2.4, z + 0.1, x + 2.4, z + 0.1, 2.75);
 
     // The house takes the cabin's place as soon as its file has loaded; if it never does, the cabin stays.
-    const draco = new DRACOLoader().setDecoderPath('/draco/');
+    const draco = new DRACOLoader().setDecoderPath('./draco/');
     new GLTFLoader()
       .setDRACOLoader(draco)
       .loadAsync(COTTAGE.file)
@@ -1874,7 +1874,7 @@ export class Forest implements World {
     // (the altar's deck only when it is there: ELEMENT_ALTAR.stage)
     const shown = YARD_SPOTS.filter((y) => ELEMENT_ALTAR.stage || y.model !== ELEMENT_ALTAR.deck);
     const models = [...new Set(shown.map((y) => y.model))];
-    const yardDraco = new DRACOLoader().setDecoderPath('/draco/');
+    const yardDraco = new DRACOLoader().setDecoderPath('./draco/');
     const yardLoader = new GLTFLoader().setDRACOLoader(yardDraco);
     Promise.all(models.map((m) => yardLoader.loadAsync(`${YARD.files}${m}.glb`)))
       .then((gltfs) => {
@@ -2020,7 +2020,7 @@ export class Forest implements World {
     this.group.add(this.pond.mesh);
 
     // Water lilies: a few rafts of pads and flowers lying on the water in the pool's quiet corner.
-    const lilyDraco = new DRACOLoader().setDecoderPath('/draco/');
+    const lilyDraco = new DRACOLoader().setDecoderPath('./draco/');
     new GLTFLoader()
       .setDRACOLoader(lilyDraco)
       .loadAsync(POND.lilies.file)
@@ -2138,7 +2138,7 @@ export class Forest implements World {
     // The boat moored across the dock's end. It is two groups: the outer one is where it lies, the inner one is
     // what the water does to it (see `update`).
     const B = POND.boat;
-    const boatDraco = new DRACOLoader().setDecoderPath('/draco/');
+    const boatDraco = new DRACOLoader().setDecoderPath('./draco/');
     new GLTFLoader()
       .setDRACOLoader(boatDraco)
       .loadAsync(B.file)
@@ -2528,7 +2528,7 @@ export class Forest implements World {
     const A = CHAPTER1.arena;
 
     // Thornmaw's lair stands against the ring's north side, its mouth open on the ring; the way out runs into it.
-    const lairDraco = new DRACOLoader().setDecoderPath('/draco/');
+    const lairDraco = new DRACOLoader().setDecoderPath('./draco/');
     new GLTFLoader()
       .setDRACOLoader(lairDraco)
       .loadAsync(LAIR.file)
@@ -2799,10 +2799,10 @@ export class Forest implements World {
       } else if (site.look === 'circle') {
         // a circle of broken standing stones, open the way `turn` says; the monsters stand in the middle of it
         const at = site;
-        const circleDraco = new DRACOLoader().setDecoderPath('/draco/');
+        const circleDraco = new DRACOLoader().setDecoderPath('./draco/');
         new GLTFLoader()
           .setDRACOLoader(circleDraco)
-          .loadAsync('/assets/yard/stonecircle.glb')
+          .loadAsync('./assets/yard/stonecircle.glb')
           .then((gltf) => {
             gltf.scene.traverse((o) => {
               const mesh = o as THREE.Mesh;

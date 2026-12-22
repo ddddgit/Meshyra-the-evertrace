@@ -166,7 +166,7 @@ export class Pickups {
     refill(holder, dumplingModels.get(kind) ?? standIns[kind], kind);
     if (!dumplingModels.has(kind) && !dumplingAsked.has(kind)) {
       dumplingAsked.add(kind);
-      const draco = new DRACOLoader().setDecoderPath('/draco/');
+      const draco = new DRACOLoader().setDecoderPath('./draco/');
       new GLTFLoader()
         .setDRACOLoader(draco)
         .loadAsync(K.file)

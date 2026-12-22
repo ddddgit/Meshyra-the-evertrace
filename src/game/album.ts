@@ -95,9 +95,9 @@ export const EVERYDAY_SERIES: AlbumSeries[] = [
   { name: 'Quiet Days', ids: ['elder', 'mapReader', 'dumpling', 'dumplingBoth', 'hour1'] },
 ];
 
-const pic = (id: string) => `/assets/album/${id}.webp`;
+const pic = (id: string) => `./assets/album/${id}.webp`;
 /** (the design's own pictures, 2026-12-20) */
-const story = (id: string) => `/assets/album/story/${id}.webp`;
+const story = (id: string) => `./assets/album/story/${id}.webp`;
 
 export const ALBUM: MemoryDef[] = [
   {
@@ -197,7 +197,7 @@ export const ALBUM: MemoryDef[] = [
       tab: 'everyday',
       title: d.title,
       lines: d.lines,
-      picture: size ? `/assets/album/everyday/${d.id}.webp` : '',
+      picture: size ? `./assets/album/everyday/${d.id}.webp` : '',
       focus: 50,
       tall: !!size && size[0] / size[1] < 1.6,
       aspect: size ? size[0] / size[1] : undefined,

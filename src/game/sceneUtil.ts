@@ -6,7 +6,7 @@ const textureLoader = new THREE.TextureLoader();
 export function applyPbr<T extends THREE.MeshStandardMaterial>(mat: T, name: string, repeatX: number, repeatY = repeatX): T {
   const load = (suffix: string, srgb: boolean, assign: (t: THREE.Texture) => void) =>
     textureLoader.load(
-      `/textures/${name}_${suffix}.jpg`,
+      `./textures/${name}_${suffix}.jpg`,
       (t) => {
         t.wrapS = t.wrapT = THREE.RepeatWrapping;
         t.repeat.set(repeatX, repeatY);

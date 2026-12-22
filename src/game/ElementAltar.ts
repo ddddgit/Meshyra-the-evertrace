@@ -272,7 +272,7 @@ export class ElementAltar {
 
   /** The five elements, each stood on the boards at its place, `height` tall, its front to the middle. */
   async load(): Promise<void> {
-    const draco = new DRACOLoader().setDecoderPath('/draco/');
+    const draco = new DRACOLoader().setDecoderPath('./draco/');
     const loader = new GLTFLoader().setDRACOLoader(draco);
     try {
       const list = altarElements();

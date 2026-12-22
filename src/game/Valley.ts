@@ -30,7 +30,7 @@ export class ValleyMap implements World {
       paint: CHAPTER2.paint,
       // (Chapter II has no way in since v1.0; its four ground textures are in backups/unused-assets-v1.0-2026-12-20/public/assets/textures/valley/:
       // put them back here before starting it)
-      textures: '/assets/textures/valley/',
+      textures: './assets/textures/valley/',
       onStage,
     });
     return new ValleyMap(valley);

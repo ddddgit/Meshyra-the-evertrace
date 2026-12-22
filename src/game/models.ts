@@ -75,35 +75,35 @@ let heroineNow: HeroineKey = startingHeroine();
 export const MODEL_MANIFEST: Record<ModelId, ModelSpec> = {
   meshy: { url: HEROINE.files[heroineNow], targetHeight: MESHY.targetHeight, groundOffset: 0, rotationY: 0 },
   // (the delivered slime is a wide, low dome: 0.75 m high makes it about 1.45 m across)
-  slime: { url: '/assets/slime.glb', targetHeight: 0.75, groundOffset: 0, rotationY: 0 },
+  slime: { url: './assets/slime.glb', targetHeight: 0.75, groundOffset: 0, rotationY: 0 },
   // (the leafwing beetle: 0.9 m from its feet to the tips of its raised wings, about 1.6 m long)
-  beetle: { url: '/assets/beetle.glb', targetHeight: 0.9, groundOffset: 0, rotationY: 0 },
+  beetle: { url: './assets/beetle.glb', targetHeight: 0.9, groundOffset: 0, rotationY: 0 },
   // (the crystal wasp: 1.2 m to the tips of its raised wings; how high each flies is its own, ENEMIES.wasp.hover)
-  wasp: { url: '/assets/wasp.glb', targetHeight: 1.2, groundOffset: 0, rotationY: 0 },
+  wasp: { url: './assets/wasp.glb', targetHeight: 1.2, groundOffset: 0, rotationY: 0 },
   // (Thornmaw: the thorn beast, BOSS_MODEL; its clips are named, as their own names would pick the wrong ones)
   boss: {
-    url: '/assets/boss.glb',
+    url: './assets/boss.glb',
     targetHeight: BOSS_MODEL.height,
     groundOffset: 0,
     rotationY: 0,
     clips: { idle: BOSS_MODEL.stand, move: BOSS_MODEL.prowl, attack: BOSS_MODEL.slam.clip, impact: BOSS_MODEL.slam.impact, pace: BOSS_MODEL.prowlPace, breathe: BOSS_MODEL.breathe, breathePeriod: BOSS_MODEL.breathePeriod },
   },
   // (the blast jelly floats: its tentacle tips half a metre off the ground)
-  jelly: { url: '/assets/jelly.glb', targetHeight: 1.2, groundOffset: 0.5, rotationY: 0 },
+  jelly: { url: './assets/jelly.glb', targetHeight: 1.2, groundOffset: 0.5, rotationY: 0 },
   // (the storm lizard: 1.5 m to the tips of its antlers, about 2.6 m from snout to tail)
-  spitter: { url: '/assets/spitter.glb', targetHeight: 1.5, groundOffset: 0, rotationY: 0 },
+  spitter: { url: './assets/spitter.glb', targetHeight: 1.5, groundOffset: 0, rotationY: 0 },
   // (the crystal boar: 1.4 m to the top of its crystals, about 2.4 m from snout to tail)
-  charger: { url: '/assets/charger.glb', targetHeight: 1.4, groundOffset: 0, rotationY: 0 },
-  golem: { url: '/assets/golem.glb', targetHeight: 3.2, groundOffset: 0, rotationY: 0 },
-  rockgolem: { url: '/assets/rockgolem.glb', targetHeight: 3.0, groundOffset: 0, rotationY: 0 },
-  rockthrower: { url: '/assets/rockthrower.glb', targetHeight: 2.6, groundOffset: 0, rotationY: 0 },
+  charger: { url: './assets/charger.glb', targetHeight: 1.4, groundOffset: 0, rotationY: 0 },
+  golem: { url: './assets/golem.glb', targetHeight: 3.2, groundOffset: 0, rotationY: 0 },
+  rockgolem: { url: './assets/rockgolem.glb', targetHeight: 3.0, groundOffset: 0, rotationY: 0 },
+  rockthrower: { url: './assets/rockthrower.glb', targetHeight: 2.6, groundOffset: 0, rotationY: 0 },
   // (the mossback guardian, in the Vine Creeper's place: 0.6 m to the top of its shell, about 0.85 m from claws to tail)
-  vine: { url: '/assets/vine.glb', targetHeight: 0.6, groundOffset: 0, rotationY: 0 },
+  vine: { url: './assets/vine.glb', targetHeight: 0.6, groundOffset: 0, rotationY: 0 },
   // (the Spark Wisp is the sunwing sprite: 1 m from tail feathers to wingtips, about as wide; it flies, and floats a
   // further 0.3 m up so its head is about at Meshy's chest)
-  spark: { url: '/assets/spark.glb', targetHeight: 1.0, groundOffset: 0.3, rotationY: 0 },
+  spark: { url: './assets/spark.glb', targetHeight: 1.0, groundOffset: 0.3, rotationY: 0 },
   // (the practice target: the courtyard's training dummy, the same model and size as the one by the rune stones)
-  target: { url: '/assets/yard/dummy.glb', targetHeight: 2.0, groundOffset: 0, rotationY: 0 },
+  target: { url: './assets/yard/dummy.glb', targetHeight: 2.0, groundOffset: 0, rotationY: 0 },
 };
 
 const MODEL_IDS = Object.keys(MODEL_MANIFEST) as ModelId[];
@@ -193,7 +193,7 @@ const fileName = (url: string) => url.slice(url.lastIndexOf('/') + 1);
  */
 async function availableFiles(): Promise<Set<string> | null> {
   try {
-    const res = await fetch('/asset-list.json', { cache: 'no-store' });
+    const res = await fetch('./asset-list.json', { cache: 'no-store' });
     if (!res.ok) return null;
     const list: unknown = await res.json();
     return Array.isArray(list) ? new Set(list.map(String)) : null;
@@ -205,7 +205,7 @@ async function availableFiles(): Promise<Set<string> | null> {
 let sharedLoader: GLTFLoader | null = null;
 /** One loader for every GLB. Meshy's compressed exports use Draco geometry; the decoder lives in public/draco/. */
 function gltfLoader(): GLTFLoader {
-  return (sharedLoader ??= new GLTFLoader().setDRACOLoader(new DRACOLoader().setDecoderPath('/draco/')));
+  return (sharedLoader ??= new GLTFLoader().setDRACOLoader(new DRACOLoader().setDecoderPath('./draco/')));
 }
 
 /** Every heroine loaded so far, so switching back to one is instant. */

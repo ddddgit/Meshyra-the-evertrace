@@ -93,7 +93,7 @@ export class Hud {
         <div id="footRow">
           <div class="passiveRow" data-r="passives"></div>
           <span class="footSep"></span>
-          <span class="keys"><b>W A S D</b> <em>Move</em><i>•</i><b>Shift</b> <em>Walk / Run</em><i>•</i><b>Z</b> <em>Stroll</em><i>•</i><b>Space</b> <em>Dash</em><i>•</i><b>F</b> <em>Jump</em><i>•</i><b>T</b> <em>Skills</em></span>
+          <span class="keys"><b>W A S D</b> <em>Move</em><i>•</i><b>Shift</b> <em>Walk / Run</em><i>•</i><b>Z</b> <em>Stroll</em><i>•</i><b>Space</b> <em>Dash</em><i>•</i><b>F</b> <em>Jump</em>${import.meta.env.DEV ? '<i>•</i><b>T</b> <em>Skills</em>' : ''}</span>
           <span id="viewHint" class="keys"><i>•</i><b>E</b> <em>Interact</em><i>•</i><b>Scroll</b> <em>Zoom</em><i>•</i><b>C</b> <em>Reset view</em><i>•</i><b>Tab</b> <em>Build</em><i>•</i><b>Esc</b> <em>Pause</em></span>
         </div>
 
@@ -105,7 +105,7 @@ export class Hud {
     this.routeIntroEl = el(`<div id="routeIntro" aria-live="polite"></div>`);
     root.append(this.routeIntroEl);
     // Debug readout: slope under Meshy and her speed as a share of flat speed. Shown with ?debug in the URL or the ` key.
-    this.debugEl = el(`<div id="debugReadout" class="${new URLSearchParams(location.search).has('debug') ? '' : 'hidden'}"></div>`);
+    this.debugEl = el(`<div id="debugReadout" class="${import.meta.env.DEV && new URLSearchParams(location.search).has('debug') ? '' : 'hidden'}"></div>`);
     root.append(this.debugEl);
     this.testEl = el(`<div id="skillTest" class="testPanel shut">${skillTestList()}</div>`);
     root.append(this.testEl);
@@ -121,6 +121,9 @@ export class Hud {
     root.append(this.monsterSkillsEl);
     this.sandboxRowsEl = el(`<div id="sandboxRows" class="testPanel shut">${sandboxRowsList()}</div>`);
     root.append(this.sandboxRowsEl);
+    // The seven test lists above are developer tools: on the dev server only. In the built game players get they are
+    // taken off the page again, and their keys do nothing (Game.ts, 2026-12-21).
+    if (!import.meta.env.DEV) for (const list of [this.testEl, this.monsterEl, this.dumplingEl, this.castEl, this.bodyEl, this.monsterSkillsEl, this.sandboxRowsEl]) list.remove();
     root.append(this.rootEl, this.toastEl);
     this.rootEl.querySelectorAll<HTMLElement>('[data-r]').forEach((n) => (this.refs[n.dataset.r!] = n));
     this.hintEl = this.rootEl.querySelector('#viewHint')!;

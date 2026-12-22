@@ -64,11 +64,31 @@ function assetListPlugin(): Plugin {
  * backups/unused-assets-v1.0-2026-12-20/vite.config.ts.before-kfx.)
  */
 
+/**
+ * The effects module (src/vfx/elemental, copied unchanged from the casting sandbox) reads its files from '/kfx', the
+ * site root. This points it at './kfx' next to the page instead, without editing the copied file, so the game also
+ * runs from a subfolder such as GitHub Pages' /Meshyra-the-evertrace/ (2026-12-21).
+ */
+function relativeKfxPlugin(): Plugin {
+  return {
+    name: 'meshyra-relative-kfx',
+    transform(code, id) {
+      if (!id.split('?')[0].endsWith('/unityfx/UnityFxAssets.js')) return null;
+      const out = code.replace("export const KFX_ROOT = '/kfx';", "export const KFX_ROOT = './kfx';");
+      if (out === code) this.warn('KFX_ROOT line not found: effects will load from the site root');
+      return { code: out, map: null };
+    },
+  };
+}
+
 export default defineConfig({
+  // Relative paths, so the built game runs from any folder: the site root or a subfolder like GitHub Pages'
+  // https://<user>.github.io/<repo>/. The game's own file paths are written './assets/...' to match (2026-12-21).
+  base: './',
   // 'mpa' turns off the SPA fallback, so a missing /assets/x.glb is a real 404
   // instead of index.html served with status 200.
   appType: 'mpa',
-  plugins: [assetListPlugin()],
+  plugins: [assetListPlugin(), relativeKfxPlugin()],
   build: {
     // Keep Vite's hashed bundles out of /assets, which is the Meshy model folder.
     assetsDir: 'bundle',
